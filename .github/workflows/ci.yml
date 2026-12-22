@@ -35,6 +35,6 @@ jobs:
           test-go: true
           test-swift: false
       - name: Parse examples
-        uses: tree-sitter/parse-action@v4
+        uses: tree-sitter/parse-action@v5
         with:
           files: examples/**/*.{pact,repl}
